@@ -12,7 +12,6 @@ authors = ["Orhun Parmaksız <orhunparmaksiz@gmail.com>"]
 edition = "2021"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/orhun/tuitar"
-homepage = "https://github.com/orhun/tuitar"
 documentation = "https://github.com/orhun/tuitar#"
 rust-version = "1.77"
 
